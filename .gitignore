@@ -43,3 +43,7 @@ desktop.ini
 Thumbs.db
 .claude/
 .vscode/
+
+# Sirf project files wali ReelCut.zip GitHub par jaati hai
+*.zip
+!/ReelCut.zip

@@ -1,5 +1,7 @@
 # ReelForge
 
+**Video cutter with Hindi dubbing and Instagram reels / story videos (1080x1920).**
+
 Windows ke liye video studio: lambi video ko parts mein todo, Hindi mein dub karo, aur Instagram Reels banao. Sab kuch `.bat` file par double-click se.
 
 | File | Kaam |
@@ -8,6 +10,8 @@ Windows ke liye video studio: lambi video ko parts mein todo, Hindi mein dub kar
 | `Hindi-Dub.bat` | Parts ka Hindi dub (male, female, child, bheed ki awaazein) + `.srt` subtitles |
 | `Make-Instagram-Reels.bat` | Video ke best hisson se 1080x1920 Reels, mood ke hisaab se BGM |
 | `Make-Image-Reel.bat` | 1 se 100+ photos se 30 sec ki Reel (bina music) |
+
+**Download:** [ReelCut.zip](https://github.com/im9ik/ReelForge/raw/main/ReelCut.zip) (sirf project files). Unzip karke neeche wala setup karein.
 
 ## Folders
 
