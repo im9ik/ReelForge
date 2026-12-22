@@ -1,0 +1,28 @@
+{
+  "reel_count": 6,
+  "reel_length_sec": 60,
+  "length_flex_sec": 12,
+  "min_gap_between_reels_sec": 30,
+
+  "title": "",
+  "title_seconds": 4,
+  "end_text": "Follow for the next part",
+  "end_text_seconds": 3,
+  "font": "C:/Windows/Fonts/arialbd.ttf",
+
+  "bgm_enabled": true,
+  "bgm_source": "auto",
+  "bgm_volume_db": -14,
+  "bgm_duck_under_dialogue": true,
+  "target_loudness_lufs": -14,
+
+  "moods": {
+    "action":    { "feel": ["Epic", "Intense", "Action", "Driving", "Aggressive"], "bpm": [95, 175] },
+    "mystery":   { "feel": ["Mystical", "Mysterious", "Dark", "Epic", "Suspenseful"], "bpm": [60, 125] },
+    "emotional": { "feel": ["Somber", "Mystical", "Calming", "Uplifting"], "bpm": [50, 105] }
+  },
+  "avoid_feel": ["Humorous", "Bouncy", "Grooving", "Ren Faire", "Medieval"],
+  "prefer_instruments": ["Choir", "Strings", "Violin", "Cello", "French Horn", "Orchestra", "Piano", "Brass", "Trombone"],
+
+  "hashtags": "#reels #shortdrama #fantasy #drama #magic #viral #explore #story #trending #fyp"
+}

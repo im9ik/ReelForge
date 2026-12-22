@@ -1,0 +1,11 @@
+# Hindi dub ke tools (Python 3.13, CPU). Install karne ka tarika: README.md
+--extra-index-url https://download.pytorch.org/whl/cpu
+torch==2.15.0+cpu
+torchaudio==2.11.1+cpu
+numpy==2.5.5
+soundfile==0.14.0
+demucs==4.1.0
+earshot==1.2.2
+faster-whisper==1.2.1
+argostranslate==1.11.0
+edge-tts==7.4.2

@@ -1,0 +1,45 @@
+# --- Aapka content: kabhi GitHub par nahi jaata ---
+Studio/1-INPUT/**
+!Studio/1-INPUT/*/
+!Studio/1-INPUT/*/.gitkeep
+Studio/2-OUTPUT/
+
+# Media kahin bhi ho (videos, logo, photos, audio)
+*.mp4
+*.mov
+*.mkv
+*.webm
+*.avi
+*.m4v
+*.png
+*.jpg
+*.jpeg
+*.webp
+*.heic
+*.wav
+*.mp3
+*.m4a
+
+# Bheed ki CC0 (free) awaazein code ke saath jaati hain
+!Studio/system/dub/sfx_library/*.mp3
+
+# --- Dobara ban ya install ho jaane wali cheezein ---
+Studio/system/tools/
+Studio/system/dub/work/
+Studio/system/instagram/cache/
+Studio/system/instagram/music/
+.venv/
+__pycache__/
+*.pyc
+
+# --- Private keys ---
+openverse_auth.json
+.env
+*.key
+*.pem
+
+# --- Windows / editor ---
+desktop.ini
+Thumbs.db
+.claude/
+.vscode/

@@ -1,0 +1,36 @@
+{
+  "_help": "Har type / character ke liye awaaz. voice = Microsoft Edge voice, pitch = Hz, rate = %. Character naam se bhi entry bana sakte hain (hindi.json ke 'speaker' se match).",
+  "types": {
+    "male":      { "voice": "hi-IN-MadhurNeural", "pitch": 0,   "rate": 0 },
+    "male2":     { "voice": "en-US-AndrewMultilingualNeural", "pitch": -2, "rate": 0 },
+    "male3":     { "voice": "en-US-BrianMultilingualNeural", "pitch": -4, "rate": 0 },
+    "young_male":{ "voice": "hi-IN-MadhurNeural", "pitch": 8,   "rate": 4 },
+    "old_male":  { "voice": "hi-IN-MadhurNeural", "pitch": -14, "rate": -8 },
+    "villain":   { "voice": "en-US-AndrewMultilingualNeural", "pitch": -10, "rate": -4 },
+    "female":    { "voice": "hi-IN-SwaraNeural",  "pitch": 0,   "rate": 0 },
+    "female2":   { "voice": "en-US-AvaMultilingualNeural", "pitch": 0, "rate": 0 },
+    "old_female":{ "voice": "hi-IN-SwaraNeural",  "pitch": -12, "rate": -8 },
+    "child":     { "voice": "hi-IN-SwaraNeural",  "pitch": 45,  "rate": 6 },
+    "narrator":  { "voice": "hi-IN-MadhurNeural", "pitch": -4,  "rate": -2 }
+  },
+  "crowd": [
+    { "voice": "hi-IN-MadhurNeural", "pitch": -6, "rate": 0,  "delay": 0.00 },
+    { "voice": "en-US-AndrewMultilingualNeural", "pitch": -12, "rate": 3, "delay": 0.07 },
+    { "voice": "en-US-BrianMultilingualNeural", "pitch": 4, "rate": -3, "delay": 0.13 },
+    { "voice": "hi-IN-SwaraNeural", "pitch": -4, "rate": 2, "delay": 0.05 },
+    { "voice": "en-US-AvaMultilingualNeural", "pitch": 6, "rate": -2, "delay": 0.18 },
+    { "voice": "hi-IN-MadhurNeural", "pitch": 10, "rate": 5, "delay": 0.22 }
+  ],
+  "characters": {
+    "Rowan":       { "voice": "hi-IN-MadhurNeural", "pitch": -4, "rate": 0 },
+    "Evelyn":      { "voice": "hi-IN-SwaraNeural", "pitch": 0, "rate": 0 },
+    "Mia":         { "voice": "hi-IN-SwaraNeural", "pitch": 45, "rate": 6 },
+    "Helena":      { "voice": "en-US-AvaMultilingualNeural", "pitch": -6, "rate": 0 },
+    "Edmund":      { "voice": "en-US-BrianMultilingualNeural", "pitch": -12, "rate": -6 },
+    "Dorian":      { "voice": "en-US-AndrewMultilingualNeural", "pitch": -8, "rate": -2 },
+    "Maid":        { "voice": "en-US-EmmaMultilingualNeural", "pitch": 0, "rate": 0 },
+    "Onlooker_M":  { "voice": "en-AU-WilliamMultilingualNeural", "pitch": 0, "rate": 4 },
+    "Onlooker_M2": { "voice": "en-US-BrianMultilingualNeural", "pitch": 6, "rate": 4 },
+    "Onlooker_F":  { "voice": "en-US-EmmaMultilingualNeural", "pitch": 6, "rate": 4 }
+  }
+}

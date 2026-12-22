@@ -1,0 +1,9 @@
+{
+  "target_length_sec": 30,
+  "min_sec_per_image": 0.5,
+  "fps": 30,
+  "zoom_amount": 0.15,
+  "transitions": ["fade", "smoothleft", "circleopen", "zoomin", "smoothup", "hblur", "slideleft", "dissolve", "radial", "fadeblack", "smoothright", "circleclose"],
+  "color_grade": true,
+  "vignette": true
+}
